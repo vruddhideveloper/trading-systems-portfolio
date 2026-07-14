@@ -7,8 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build"
   },
+  "homepage": "https://vruddhideveloper.github.io/trading-systems-portfolio/",
   "dependencies": {
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
